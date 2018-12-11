@@ -1,4 +1,4 @@
 !https://criandoparasite.files.wordpress.com/2018/12/cropped-fundo_titulo.png?w=450(Logo)!
 
 
-Para implementar um Site, teve-se que preparar um plano de projeto!
+Implementando o site "Jornal Atual".
