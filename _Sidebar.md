@@ -15,3 +15,7 @@
 ### Visão Geral
 
    >[EAP](https://github.com/Ari03/GP20182/wiki/VIS%C3%83O-MACRO-DO-PROJETO)
+
+### Cronograma
+   
+   >[Detalhes do Cronograma](https://github.com/Ari03/GP20182/wiki/CRONOGRAMA)
