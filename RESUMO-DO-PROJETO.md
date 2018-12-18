@@ -18,6 +18,15 @@
 
 |Código das Estórias| Interação |Local de Armazenamento|
 |:-:|:----------------------------:|:------------------:|
-|ET001  | Sprint Planning 1  |     |
-|ET002  |     |Viu prof. utilizando|
-|ET003  |     |Utiliza para tudo  |
+|ET001  | Sprint Planning 1  | [Link ](https://github.com/Ari03/GP20182/wiki/Plano-de-Est%C3%B3rias)  |
+|ET002  |  Sprint Planning 1    | [Link ](https://github.com/Ari03/GP20182/wiki/Plano-de-Est%C3%B3rias)   |
+|ET003  |   Sprint Planning 2   | [Link ](https://github.com/Ari03/GP20182/wiki/Plano-de-Est%C3%B3rias)   |
+|ET004  | Sprint Planning 3  | [Link ](https://github.com/Ari03/GP20182/wiki/Plano-de-Est%C3%B3rias)      |
+|ET005  |  Sprint Planning 4 |[Link ](https://github.com/Ari03/GP20182/wiki/Plano-de-Est%C3%B3rias)   |
+|ET006  |   Sprint Planning 5   |[Link ](https://github.com/Ari03/GP20182/wiki/Plano-de-Est%C3%B3rias)    |
+|ET007  | Sprint Planning 5  | [Link ](https://github.com/Ari03/GP20182/wiki/Plano-de-Est%C3%B3rias)      |
+|ET008  |  Sprint Planning 6    |[Link ](https://github.com/Ari03/GP20182/wiki/Plano-de-Est%C3%B3rias)  |
+|ET009  |   Sprint Planning 6   |[Link ](https://github.com/Ari03/GP20182/wiki/Plano-de-Est%C3%B3rias)    |
+|ET0010  | Sprint Planning 6  | [Link ](https://github.com/Ari03/GP20182/wiki/Plano-de-Est%C3%B3rias)      |
+|ET0011 |   Sprint Planning 6   |[Link ](https://github.com/Ari03/GP20182/wiki/Plano-de-Est%C3%B3rias)  |
+|ET0012  |    Sprint Planning 6  |[Link ](https://github.com/Ari03/GP20182/wiki/Plano-de-Est%C3%B3rias)    |
