@@ -2,8 +2,8 @@
 
 
 |Código.|Título  |PO| Tipo de Usuário | Tarefa  | Objetivo
-|:-:|:---------------:|:------------------:|:------------------:|:------------------:|:----------------------------------:|
-|ET001  | Estoria 1  | Murilo    |  Diagramadores | Definir um layout off |  Assim quando as notícias tiverem aprovação do editor , possam ser incluídas 
+|:-:|:---------------:|:------------------:|:---------------------:|:------------------:|:----------------------------------:|
+|ET001  | Estoria 1  | Murilo    |  Diagramadores | Definir um layout off    |  Assim quando as notícias tiverem aprovação do editor , possam ser incluídas 
 
 
 ***
@@ -32,44 +32,43 @@
 
 |Código.|Título  |PO| Tipo de Usuário | Tarefa  | Objetivo
 |:-:|:---------------:|:------------------:|:------------------:|:------------------:|:----------------------------------:|
-|ET005  | Estoria 5  | Ariadne    |  Diagramadores | Definir um layout off |  Assim quando as notícias tiverem aprovação do editor , possam ser incluídas 
+|ET005  | Estoria 5  | Ariadne    |  Editor CEO | Ver as estatísticas de visualização do site |  Saber qual é o meu publica que acessa o meu jornal
 
 ***
 
 |Código.|Título  |PO| Tipo de Usuário | Tarefa  | Objetivo
 |:-:|:---------------:|:------------------:|:------------------:|:------------------:|:----------------------------------:|
-|ET006  | Estoria 1  | Murilo    |  Diagramadores | Definir um layout off |  Assim quando as notícias tiverem aprovação do editor , possam ser incluídas 
+|ET006  | Estoria 6  | Ariadne    |  Estágiário do Editor | Adicionar 2 postagem por dia |  Publicar no jornal
+***
+
+|Código.|Título  |PO| Tipo de Usuário | Tarefa  | Objetivo
+|:-:|:---------------:|:------------------:|:------------------:|:------------------:|:----------------------------------:|
+|ET007  | Estoria 7  | Gabriel    |  Editor executivo | Gostaria de divulgar um evento |  Parabenizar os meus funcionários 
 
 ***
 
 |Código.|Título  |PO| Tipo de Usuário | Tarefa  | Objetivo
 |:-:|:---------------:|:------------------:|:------------------:|:------------------:|:----------------------------------:|
-|ET007  | Estoria 1  | Murilo    |  Diagramadores | Definir um layout off |  Assim quando as notícias tiverem aprovação do editor , possam ser incluídas 
-
-***
-
-|Código.|Título  |PO| Tipo de Usuário | Tarefa  | Objetivo
-|:-:|:---------------:|:------------------:|:------------------:|:------------------:|:----------------------------------:|
-|ET008  | Estoria 1  | Murilo    |  Diagramadores | Definir um layout off |  Assim quando as notícias tiverem aprovação do editor , possam ser incluídas 
+|ET008  | Estoria 8  | Gabriel    |  Usuários mais velhos | Acessar o resumo das novelas |  Ficar informada no que irá acontecer
 
 
 ***
 
 |Código.|Título  |PO| Tipo de Usuário | Tarefa  | Objetivo
 |:-:|:---------------:|:------------------:|:------------------:|:------------------:|:----------------------------------:|
-|ET009  | Estoria 1  | Murilo    |  Diagramadores | Definir um layout off |  Assim quando as notícias tiverem aprovação do editor , possam ser incluídas 
+|ET009  | Estoria 9  | Geovanne    | Usuários mais velhos  | Poder aumentar o letra do site com facilidade |  Poder enxergar com mais facilidade as noticias
 
 ***
 
 |Código.|Título  |PO| Tipo de Usuário | Tarefa  | Objetivo
 |:-:|:---------------:|:------------------:|:------------------:|:------------------:|:----------------------------------:|
-|ET010  | Estoria 1  | Murilo    |  Diagramadores | Definir um layout off |  Assim quando as notícias tiverem aprovação do editor , possam ser incluídas 
+|ET010  | Estoria 10  | Geovanne    |  Usuários adultos |Ter categorias diversas  |  De acessar a categoria que gostaria de ler no dia
 
 ***
 
 |Código.|Título  |PO| Tipo de Usuário | Tarefa  | Objetivo
 |:-:|:---------------:|:------------------:|:------------------:|:------------------:|:----------------------------------:|
-|ET011  | Estoria 1  | Murilo    |  Diagramadores | Definir um layout off |  Assim quando as notícias tiverem aprovação do editor , possam ser incluídas 
+|ET011...  | Estoria 1  | Murilo    |  Diagramadores | Definir um layout off |  Assim quando as notícias tiverem aprovação do editor , possam ser incluídas 
 
 
 ***
