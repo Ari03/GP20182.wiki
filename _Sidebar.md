@@ -19,3 +19,7 @@
 ### Cronograma
    
    >[Detalhes do Cronograma](https://github.com/Ari03/GP20182/wiki/CRONOGRAMA)
+
+### Time
+
+   >
