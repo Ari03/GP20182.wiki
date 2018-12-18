@@ -3,7 +3,7 @@
 
 |Código.|Título  |PO| Tipo de Usuário | Tarefa  | Objetivo
 |:-:|:---------------:|:------------------:|:---------------------:|:------------------:|:----------------------------------:|
-|ET001  | Estoria 1  | Murilo    |  Diagramadores | Definir um layout off    |  Assim quando as notícias tiverem aprovação do editor , possam ser incluídas 
+|ET001  | Estoria 1  | Murilo    |  Diagramadores | Definir um  layout  off    |  Assim quando as notícias tiverem aprovação do editor , possam ser incluídas 
 
 
 ***
@@ -68,13 +68,19 @@
 
 |Código.|Título  |PO| Tipo de Usuário | Tarefa  | Objetivo
 |:-:|:---------------:|:------------------:|:------------------:|:------------------:|:----------------------------------:|
-|ET011...  | Estoria 1  | Murilo    |  Diagramadores | Definir um layout off |  Assim quando as notícias tiverem aprovação do editor , possam ser incluídas 
+|ET011  | Estoria 11  | Murilo    |  Usuários mais novos | Ler o meu horoscopo |  Ficar informada sobre signos 
 
 
 ***
 
 |Código.|Título  |PO| Tipo de Usuário | Tarefa  | Objetivo
 |:-:|:---------------:|:------------------:|:------------------:|:------------------:|:----------------------------------:|
-|ET012  | Estoria 1  | Murilo    |  Diagramadores | Definir um layout off |  Assim quando as notícias tiverem aprovação do editor , possam ser incluídas 
+|ET012  | Estoria 12  | Murilo    |  Usuários mais novos | Não ter problema de visualizar o site no celular | Ter facilidade em ver as noticias
 
+
+***
+
+|Código.|Título  |PO| Tipo de Usuário | Tarefa  | Objetivo
+|:-:|:---------------:|:------------------:|:------------------:|:------------------:|:----------------------------------:|
+|ET013  | Estoria 13  | Matheus    |  Usuários mais novos | Demorar menos de 5 segundos para o site carregar | Ficar menos tempo esperando acessar um site
 
