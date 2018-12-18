@@ -7,4 +7,8 @@
 
 ### Estórias
     
-   >[Plano de Projeto](https://github.com/Ari03/GP20182/wiki/RESUMO-DO-PROJETO)
+   >[Artefato das Estórias](https://github.com/Ari03/GP20182/wiki/Plano-de-Est%C3%B3rias)
+
+## Matriz de Rastreabilidade 
+
+   >![Matriz de Rastreabilidade](https://github.com/Ari03/GP20182/wiki/MATRIZ-DE-RASTREABILIDADE)
