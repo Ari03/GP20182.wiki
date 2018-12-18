@@ -8,6 +8,5 @@ Aqui estão organizados todos os Templates e Planos para o projeto do "Jornal At
 * 2.VISÃO MACRO DO PROJETO
 * 3.ESTÓRIAS, PRIORIDADES E RISCOS
 * 4.CRONOGRAMA
-* 5.ORÇAMENTO
 * 6.TIME
-* 7.ÍNDICE DOS ARTEFATOS
+
