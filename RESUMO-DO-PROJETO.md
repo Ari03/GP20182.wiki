@@ -15,3 +15,9 @@
 
 **Início e Término previstos :** 30/10/2018  - 15/12/2018
 
+
+|Código das Estórias| Interação |Local de Armazenamento|
+|:-:|:----------------------------:|:------------------:|
+|ET001  | Sprint Planning 1  |     |
+|ET002  |     |Viu prof. utilizando|
+|ET003  |     |Utiliza para tudo  |
